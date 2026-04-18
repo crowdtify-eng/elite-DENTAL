@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EliteCare Dental — Advanced Dental Care for a Confident Smile</title>
+  <meta name="description" content="EliteCare Dental is a premium dental clinic offering world-class dental treatments including implants, orthodontics, cosmetic dentistry, and more. Book your consultation today.">
+  <meta name="keywords" content="dental clinic, dentist, dental implants, orthodontics, teeth whitening, cosmetic dentistry, root canal, EliteCare Dental">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <svg class="logo__icon" viewBox="0 0 40 40" width="40" height="40" fill="none">
+          <circle cx="20" cy="20" r="18" stroke="#B8860B" stroke-width="2"/>
+          <path d="M14 26c0-6 3-12 6-12s6 6 6 12" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="12" r="3" fill="#B8860B"/>
+        </svg>
+        <span class="logo__text">EliteCare <span class="logo__accent">Dental</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#doctors" class="nav__link">Doctors</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#appointment" class="btn btn--primary header__cta">Book Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__tag">Welcome to EliteCare Dental</p>
+        <h1 class="hero__title">Advanced Dental Care for a <span class="text-gold">Confident Smile</span></h1>
+        <p class="hero__subtitle">Delivering world-class dental treatments with precision, comfort, and care.</p>
+        <div class="hero__actions">
+          <a href="#appointment" class="btn btn--primary btn--lg">Book Appointment</a>
+          <a href="#services" class="btn btn--outline btn--lg">View Services</a>
+        </div>
+        <div class="hero__badges">
+          <div class="badge">
+            <div class="badge__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="badge__text">
+              <strong>ISO Certified</strong>
+              <span>Clinic</span>
+            </div>
+          </div>
+          <div class="badge">
+            <div class="badge__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#B8860B" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
+            <div class="badge__text">
+              <strong>15+ Years</strong>
+              <span>Experience</span>
+            </div>
+          </div>
+          <div class="badge">
+            <div class="badge__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="badge__text">
+              <strong>10,000+</strong>
+              <span>Happy Patients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__image">
+        <div class="hero__image-wrapper">
+          <img src="images/hero-dentist.png" alt="Professional dental care at EliteCare Dental" loading="eager">
+          <div class="hero__image-accent"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__bg-pattern"></div>
+  </section>
+
+  <!-- ============ SERVICES SECTION ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Our Services</p>
+        <h2 class="section-title">Comprehensive Dental <span class="text-gold">Solutions</span></h2>
+        <p class="section-desc">We offer a full spectrum of dental services, combining expertise with the latest technology for optimal results.</p>
+      </div>
+      <div class="services__grid">
+        <!-- Service 1 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <path d="M32 8c-8 0-14 6-14 14 0 10 6 20 10 28h8c4-8 10-18 10-28 0-8-6-14-14-14z"/>
+              <line x1="26" y1="36" x2="38" y2="36"/>
+              <line x1="28" y1="42" x2="36" y2="42"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">General Dentistry</h3>
+          <p class="service-card__desc">Routine checkups, cleaning, and preventive care to maintain oral health.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <path d="M32 8c-8 0-14 6-14 14 0 10 6 20 10 28h8c4-8 10-18 10-28 0-8-6-14-14-14z"/>
+              <circle cx="32" cy="22" r="4"/>
+              <line x1="32" y1="26" x2="32" y2="40"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Root Canal Treatment</h3>
+          <p class="service-card__desc">Advanced painless procedures to treat infection and save natural teeth.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <rect x="16" y="16" width="32" height="32" rx="6"/>
+              <path d="M24 28h16M24 36h16"/>
+              <path d="M20 12v8M44 12v8"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Orthodontics</h3>
+          <p class="service-card__desc">Modern solutions for perfectly aligned teeth and improved bite.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+        <!-- Service 4 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <path d="M32 12c-6 0-10 4-10 10s4 14 10 22c6-8 10-16 10-22s-4-10-10-10z"/>
+              <path d="M26 28l4 4 8-8"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Teeth Whitening</h3>
+          <p class="service-card__desc">Professional whitening treatments for a brighter, radiant smile.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+        <!-- Service 5 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <path d="M32 8c-8 0-14 6-14 14 0 10 6 20 10 28h8c4-8 10-18 10-28 0-8-6-14-14-14z"/>
+              <line x1="32" y1="46" x2="32" y2="56"/>
+              <line x1="26" y1="56" x2="38" y2="56"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Dental Implants</h3>
+          <p class="service-card__desc">Permanent tooth replacement with natural look and function.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+        <!-- Service 6 -->
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#B8860B" stroke-width="2">
+              <path d="M20 40c0-8 5-16 12-16s12 8 12 16"/>
+              <path d="M16 40h32"/>
+              <circle cx="32" cy="18" r="6"/>
+              <path d="M28 8l4 4 4-4"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Cosmetic Dentistry</h3>
+          <p class="service-card__desc">Smile makeover including veneers, bonding, and contouring.</p>
+          <a href="#appointment" class="service-card__link">Learn More <span>&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__image" data-animate>
+        <img src="images/about-clinic.png" alt="EliteCare Dental Clinic Interior">
+        <div class="about__image-badge">
+          <span class="about__image-badge-number">15+</span>
+          <span class="about__image-badge-text">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about__content" data-animate>
+        <p class="section-tag">About Us</p>
+        <h2 class="section-title">Your Trusted Partner in <span class="text-gold">Dental Health</span></h2>
+        <p class="about__text">EliteCare Dental is committed to delivering exceptional dental care using advanced technology and patient-centered approaches. Our team of highly skilled dentists ensures that every patient receives personalized treatment in a comfortable, modern environment.</p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
+            <div>
+              <strong>15+ Years</strong>
+              <span>of Experience</span>
+            </div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <strong>10,000+</strong>
+              <span>Patients Treated</span>
+            </div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div>
+              <strong>Modern</strong>
+              <span>Equipment</span>
+            </div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <strong>Top-Tier</strong>
+              <span>Hygiene Standards</span>
+            </div>
+          </div>
+        </div>
+        <a href="#appointment" class="btn btn--primary">Book a Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DOCTORS SECTION ============ -->
+  <section class="doctors" id="doctors">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Our Specialists</p>
+        <h2 class="section-title">Meet Our <span class="text-gold">Expert Doctors</span></h2>
+        <p class="section-desc">A team of highly qualified and experienced dental professionals dedicated to your care.</p>
+      </div>
+      <div class="doctors__grid">
+        <div class="doctor-card" data-animate>
+          <div class="doctor-card__image">
+            <img src="images/doctor-arjun.png" alt="Dr. Arjun Kumar">
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Arjun Kumar</h3>
+            <p class="doctor-card__title">BDS, MDS — Cosmetic & Implant Dentistry</p>
+            <p class="doctor-card__exp">12+ Years Experience</p>
+            <p class="doctor-card__bio">Dr. Arjun is a renowned specialist in cosmetic dentistry and dental implants, known for his meticulous approach and compassionate patient care. He has successfully performed over 3,000 implant procedures.</p>
+            <div class="doctor-card__socials">
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+              <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card" data-animate>
+          <div class="doctor-card__image">
+            <img src="images/doctor-sneha.png" alt="Dr. Sneha Reddy">
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Sneha Reddy</h3>
+            <p class="doctor-card__title">BDS, MDS — Endodontics</p>
+            <p class="doctor-card__exp">9+ Years Experience</p>
+            <p class="doctor-card__bio">Dr. Sneha specializes in root canal therapy and restorative dentistry. Her gentle demeanor and expertise ensure painless treatments, earning her praise from thousands of patients.</p>
+            <div class="doctor-card__socials">
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+              <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card" data-animate>
+          <div class="doctor-card__image">
+            <img src="images/doctor-vikram.png" alt="Dr. Vikram Patel">
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Vikram Patel</h3>
+            <p class="doctor-card__title">BDS, MDS — Orthodontics</p>
+            <p class="doctor-card__exp">10+ Years Experience</p>
+            <p class="doctor-card__bio">Dr. Vikram is an expert orthodontist specializing in braces, clear aligners, and bite correction. His precision and patient-first philosophy have transformed thousands of smiles.</p>
+            <div class="doctor-card__socials">
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+              <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ APPOINTMENT BOOKING SECTION ============ -->
+  <section class="appointment" id="appointment">
+    <div class="container appointment__inner">
+      <div class="appointment__info" data-animate>
+        <p class="section-tag">Book Now</p>
+        <h2 class="section-title">Schedule Your <span class="text-gold">Appointment</span></h2>
+        <p class="appointment__desc">Take the first step towards a healthier, more confident smile. Fill out the form and our team will confirm your appointment shortly.</p>
+        <div class="appointment__features">
+          <div class="appointment__feature">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Instant Confirmation</span>
+          </div>
+          <div class="appointment__feature">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>No Waiting Time</span>
+          </div>
+          <div class="appointment__feature">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Expert Consultation</span>
+          </div>
+          <div class="appointment__feature">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Flexible Scheduling</span>
+          </div>
+        </div>
+      </div>
+      <div class="appointment__form-wrapper" data-animate>
+        <form class="appointment__form" id="appointmentForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 9XXXXXXXXX" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="service">Select Service <span class="required">*</span></label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Choose a service</option>
+                <option value="general">General Dentistry</option>
+                <option value="rootcanal">Root Canal Treatment</option>
+                <option value="orthodontics">Orthodontics (Braces & Aligners)</option>
+                <option value="whitening">Teeth Whitening</option>
+                <option value="implants">Dental Implants</option>
+                <option value="cosmetic">Cosmetic Dentistry</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date <span class="required">*</span></label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time <span class="required">*</span></label>
+              <input type="time" id="time" name="time" required>
+            </div>
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Any special requirements or notes..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitBtn">Confirm Appointment</button>
+        </form>
+        <!-- Success Message -->
+        <div class="appointment__success" id="appointmentSuccess">
+          <div class="appointment__success-inner">
+            <div class="appointment__success-icon">
+              <svg viewBox="0 0 64 64" width="64" height="64" fill="none">
+                <circle cx="32" cy="32" r="30" stroke="#27AE60" stroke-width="2"/>
+                <polyline points="20,34 28,42 44,24" stroke="#27AE60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Appointment Confirmed!</h3>
+            <p>Thank you for choosing EliteCare Dental. We have received your booking request and will confirm your appointment via phone or email shortly.</p>
+            <button class="btn btn--outline" id="bookAnother">Book Another Appointment</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS SECTION ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Testimonials</p>
+        <h2 class="section-title">What Our <span class="text-gold">Patients Say</span></h2>
+        <p class="section-desc">Don't just take our word for it — hear from patients who trust us with their smiles.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card" data-animate>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Excellent service and painless treatment. The entire team was so professional and caring. I wouldn't go anywhere else. Highly recommended!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RK</div>
+            <div>
+              <strong>Ravi Krishnan</strong>
+              <span>Dental Implant Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Very professional doctors and an impeccably clean clinic. My root canal was completely painless. Dr. Sneha was amazing — patient and gentle."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Root Canal Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Dr. Vikram made the entire braces journey smooth and comfortable. My smile has never looked better! The staff is incredibly friendly and supportive."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AM</div>
+            <div>
+              <strong>Ankit Mehta</strong>
+              <span>Orthodontics Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"I got teeth whitening done here and the results were incredible. My friends keep complimenting my smile. The clinic ambiance is so calming and premium."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">ND</div>
+            <div>
+              <strong>Neha Desai</strong>
+              <span>Teeth Whitening Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"From consultation to treatment, everything was seamless. Dr. Arjun explained every step clearly. The clinic uses top-notch equipment. Five stars!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">SK</div>
+            <div>
+              <strong>Suresh Kumar</strong>
+              <span>General Dentistry Patient</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US SECTION ============ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Why EliteCare</p>
+        <h2 class="section-title">Why Patients <span class="text-gold">Choose Us</span></h2>
+        <p class="section-desc">We go above and beyond to ensure every patient has the best possible experience.</p>
+      </div>
+      <div class="why-us__grid">
+        <div class="why-us__card" data-animate>
+          <div class="why-us__card-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#B8860B" stroke-width="1.5">
+              <circle cx="24" cy="16" r="10"/>
+              <path d="M8 42c0-8.84 7.16-16 16-16s16 7.16 16 16"/>
+              <path d="M24 12v8l4 2"/>
+            </svg>
+          </div>
+          <h3>Experienced Doctors</h3>
+          <p>Our team of specialists brings decades of combined experience to deliver exceptional care.</p>
+        </div>
+        <div class="why-us__card" data-animate>
+          <div class="why-us__card-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#B8860B" stroke-width="1.5">
+              <rect x="6" y="10" width="36" height="28" rx="4"/>
+              <circle cx="24" cy="24" r="8"/>
+              <path d="M24 20v8h6"/>
+            </svg>
+          </div>
+          <h3>Advanced Equipment</h3>
+          <p>State-of-the-art technology including digital X-rays, 3D imaging, and laser treatments.</p>
+        </div>
+        <div class="why-us__card" data-animate>
+          <div class="why-us__card-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#B8860B" stroke-width="1.5">
+              <path d="M24 4l6 12h13l-10.5 7.6L36.5 44 24 34l-12.5 10L15.5 23.6 5 16h13z"/>
+            </svg>
+          </div>
+          <h3>Pain-Free Treatment</h3>
+          <p>Advanced anesthesia and gentle techniques ensure comfortable, anxiety-free procedures.</p>
+        </div>
+        <div class="why-us__card" data-animate>
+          <div class="why-us__card-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#B8860B" stroke-width="1.5">
+              <circle cx="24" cy="24" r="20"/>
+              <path d="M16 24l6 6 10-12"/>
+            </svg>
+          </div>
+          <h3>Affordable Care</h3>
+          <p>Premium dental treatments at transparent, competitive prices with flexible payment options.</p>
+        </div>
+        <div class="why-us__card" data-animate>
+          <div class="why-us__card-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#B8860B" stroke-width="1.5">
+              <path d="M24 44s16-8 16-20V10L24 4 8 10v14c0 12 16 20 16 20z"/>
+              <path d="M16 24l6 6 10-10"/>
+            </svg>
+          </div>
+          <h3>Hygienic Environment</h3>
+          <p>ISO-certified sterilization protocols and spotlessly clean treatment rooms for your safety.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get in Touch</p>
+        <h2 class="section-title">Visit Our <span class="text-gold">Clinic</span></h2>
+        <p class="section-desc">We'd love to hear from you. Reach out to us or visit our clinic for a consultation.</p>
+      </div>
+      <div class="contact__inner">
+        <div class="contact__details" data-animate>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Clinic Address</h4>
+              <p>42, MG Road, Indiranagar<br>Bangalore, Karnataka 560038</p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              <p><a href="tel:+918012345678">+91 80123 45678</a></p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@elitecaredental.com">info@elitecaredental.com</a></p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#B8860B" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact__map" data-animate>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0133544620107!2d77.63786251482168!3d12.971598990855127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16a6f8c1c0e1%3A0x7c2b0b1b1b1b1b1b!2sIndiranagar%2C%20Bengaluru%2C%20Karnataka%20560038!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: 16px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="EliteCare Dental Clinic Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#home" class="logo logo--footer">
+            <svg class="logo__icon" viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <circle cx="20" cy="20" r="18" stroke="#B8860B" stroke-width="2"/>
+              <path d="M14 26c0-6 3-12 6-12s6 6 6 12" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="20" cy="12" r="3" fill="#B8860B"/>
+            </svg>
+            <span class="logo__text">EliteCare <span class="logo__accent">Dental</span></span>
+          </a>
+          <p class="footer__desc">Delivering world-class dental care with precision, comfort, and a patient-first approach. Your smile is our priority.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#services">General Dentistry</a></li>
+            <li><a href="#services">Root Canal Treatment</a></li>
+            <li><a href="#services">Orthodontics</a></li>
+            <li><a href="#services">Teeth Whitening</a></li>
+            <li><a href="#services">Dental Implants</a></li>
+            <li><a href="#services">Cosmetic Dentistry</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li>42, MG Road, Indiranagar</li>
+            <li>Bangalore, Karnataka 560038</li>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:info@elitecaredental.com">info@elitecaredental.com</a></li>
+            <li>Mon–Sat: 9 AM – 8 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EliteCare Dental. All rights reserved. Designed with care for your smile.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18,15 12,9 6,15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
